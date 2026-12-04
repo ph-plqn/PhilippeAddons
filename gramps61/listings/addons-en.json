@@ -1,0 +1,13 @@
+[
+  {
+    "n": "Descendants Timeline",
+    "i": "descendants_timeline",
+    "t": 8,
+    "d": "Timeline of descendants and their lifespans.",
+    "v": "1.2.1",
+    "g": "6.1",
+    "s": 3,
+    "z": "DescendantsTimeline.addon.tgz",
+    "h": "https://gramps.discourse.group/t/10244"
+  }
+]
