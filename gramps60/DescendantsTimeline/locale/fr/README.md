@@ -9,9 +9,9 @@ Vue interactive de descendance pour Gramps. L’installation et la vue ont été
 
 ![Capture d’écran de la vue Descendants Timeline](media/screenshot.png)
 
-- [Télécharger les archives de la version 1.2.0](https://github.com/ph-plqn/DescendantsTimeline/releases/tag/v1.2.0)
-- [Présentation du greffon](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/README.md)
-- [Installer ou désinstaller](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/INSTALL.md)
-- [Historique de la version](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/CHANGELOG.md)
-- [Contribuer](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/CONTRIBUTING.md)
-- [Licence GPL v2](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/LICENSE) et [attribution](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/NOTICE)
+- [Télécharger les archives de la version 1.2.2](https://github.com/ph-plqn/DescendantsTimeline/releases/tag/v1.2.0)
+- [Présentation du greffon](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/README.md)
+- [Installer ou désinstaller](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/INSTALL.md)
+- [Historique de la version](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/CHANGELOG.md)
+- [Contribuer](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/CONTRIBUTING.md)
+- [Licence GPL v2](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/LICENSE) et [attribution](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/NOTICE)

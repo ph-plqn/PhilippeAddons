@@ -8,9 +8,9 @@ An interactive descendants view for Gramps. Installation and the view have been 
 
 ![Screenshot of the Descendants Timeline view](media/screenshot.png)
 
-- [Download the files for version 1.2.0](https://github.com/ph-plqn/DescendantsTimeline/releases/tag/v1.2.0)
-- [About the addon (in French, on GitHub)](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/README.md)
-- [Install or uninstall (in French, on GitHub)](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/INSTALL.md)
-- [Version history (in French, on GitHub)](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/CHANGELOG.md)
-- [Contributing (in French, on GitHub)](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/CONTRIBUTING.md)
-- [GPL v2 license](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/LICENSE) and [attribution](https://github.com/ph-plqn/DescendantsTimeline/blob/main/DescendantsTimeline/NOTICE)
+- [Download the files for version 1.2.2](https://github.com/ph-plqn/DescendantsTimeline/releases/tag/v1.2.0)
+- [About the addon (in French, on GitHub)](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/README.md)
+- [Install or uninstall (in French, on GitHub)](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/INSTALL.md)
+- [Version history (in French, on GitHub)](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/CHANGELOG.md)
+- [Contributing (in French, on GitHub)](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/CONTRIBUTING.md)
+- [GPL v2 license](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/LICENSE) and [attribution](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/NOTICE)
