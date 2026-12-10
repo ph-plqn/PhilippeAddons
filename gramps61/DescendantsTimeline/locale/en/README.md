@@ -9,8 +9,4 @@ An interactive descendants view for Gramps. Installation and the view have been 
 ![Screenshot of the Descendants Timeline view](media/screenshot.png)
 
 - [Download the files for version 1.2.2](https://github.com/ph-plqn/PhilippeAddons/tree/main/gramps61/DescendantsTimeline)
-- [About the addon (in French, on GitHub)](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps61/DescendantsTimeline/locale/en/README.md)
-- [Install or uninstall (in French, on GitHub)](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps61/DescendantsTimeline/locale/en/INSTALL.md)
-- [Version history (in French, on GitHub)](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps61/DescendantsTimeline/locale/en/CHANGELOG.md)
-- [Contributing (in French, on GitHub)](https://github.com/ph-plqn/PhilippeAddons/tree/main/gramps61/DescendantsTimeline/CONTRIBUTING.md)
-- [GPL v2 license](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps61/DescendantsTimeline/LICENSE) and [attribution](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps61/DescendantsTimeline/NOTICE)
+- [GPL v2 license](../../LICENSE) and [attribution](../../NOTICE)
