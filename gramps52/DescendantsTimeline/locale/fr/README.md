@@ -14,4 +14,4 @@ Vue interactive de descendance pour Gramps. L’installation et la vue ont été
 - [Installer ou désinstaller](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/INSTALL.md)
 - [Historique de la version](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/CHANGELOG.md)
 - [Contribuer](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/CONTRIBUTING.md)
-- [Licence GPL v2](LICENSE) et [attribution](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps52/DescendantsTimeline/NOTICE)
+- [Licence GPL v2](../LICENSE) et [attribution](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps52/DescendantsTimeline/NOTICE)
