@@ -26,7 +26,7 @@ if (5, 2, 0) <= VERSION_TUPLE < (6, 3, 0):
         id="descendants_timeline",
         name=_("Descendants Timeline"),
         description=_("Timeline of descendants and their lifespans."),
-        version="1.2.1",
+        version="1.2.2",
         # Compatibility and status
         gramps_target_version=major_version,
         status=STABLE,
