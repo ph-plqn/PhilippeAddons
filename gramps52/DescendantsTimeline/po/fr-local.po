@@ -1,0 +1,249 @@
+# French translations for DescendantsTimeline.
+# Copyright (C) 2026 Philippe Pouliquen
+# This file is distributed under the same license as the DescendantsTimeline
+# project.
+# Philippe Pouliquen <ph.plqn@proton.me>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: DescendantsTimeline 1.2.1\n"
+"Report-Msgid-Bugs-To: ph.plqn@proton.me\n"
+"POT-Creation-Date: 2026-11-19 12:44-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Philippe Pouliquen <ph.plqn@proton.me>\n"
+"Language: fr\n"
+"Language-Team: French\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+#: descendants_timeline.gpr.py:27 descendants_timeline/gramps_entrypoint.py:87
+msgid "Descendants Timeline"
+msgstr "Chronologie des descendants"
+
+#: descendants_timeline.gpr.py:28
+msgid "Timeline of descendants and their lifespans."
+msgstr "Chronologie des descendants et de la durée de leur vie"
+
+#: descendants_timeline.gpr.py:36
+msgid "Charts"
+msgstr ""
+
+#: descendants_timeline/cooperative_timeline_load.py:62
+msgid "Reading the family tree"
+msgstr "Lecture de la généalogie"
+
+#: descendants_timeline/cooperative_timeline_load.py:179
+#: descendants_timeline/cooperative_timeline_load.py:203
+#: descendants_timeline/cooperative_timeline_load.py:362
+msgid "Previous timeline"
+msgstr "Représentation précédente"
+
+#: descendants_timeline/cooperative_timeline_load.py:263
+msgid "The data has changed. Choose another person or come back to this view."
+msgstr "Données modifiées. Changez de personne ou revenez à cette vue."
+
+#: descendants_timeline/cooperative_timeline_load.py:265
+#: descendants_timeline/cooperative_timeline_load.py:274
+#, python-format
+msgid "Previous timeline — %(message)s"
+msgstr "Représentation précédente — %(message)s"
+
+#: descendants_timeline/cooperative_timeline_load.py:272
+msgid "The timeline could not be loaded."
+msgstr "Échec du chargement de la chronologie."
+
+#: descendants_timeline/cooperative_timeline_load.py:316
+msgid "Cannot build the view: no usable date anchor."
+msgstr "Vue impossible à construire : aucun ancrage temporel admissible."
+
+#: descendants_timeline/cooperative_timeline_load.py:325
+msgid "Displaying the timeline"
+msgstr "Affichage de la chronologie"
+
+#: descendants_timeline/cooperative_timeline_load.py:357
+msgid "The timeline display could not be confirmed."
+msgstr "L’affichage de la chronologie n’a pas pu être confirmé."
+
+#: descendants_timeline/gramps_date_normalization.py:136
+#: descendants_timeline/gramps_date_normalization.py:503
+#, python-format
+msgid "between %(start)s and %(stop)s"
+msgstr "entre %(start)s et %(stop)s"
+
+#: descendants_timeline/gramps_date_normalization.py:224
+#, python-format
+msgid "before %(date)s"
+msgstr "avant %(date)s"
+
+#: descendants_timeline/gramps_date_normalization.py:225
+#, python-format
+msgid "after %(date)s"
+msgstr "après %(date)s"
+
+#: descendants_timeline/gramps_date_normalization.py:226
+#, python-format
+msgid "about %(date)s"
+msgstr "vers %(date)s"
+
+#: descendants_timeline/gramps_date_normalization.py:227
+#, python-format
+msgid "from %(date)s"
+msgstr "depuis %(date)s"
+
+#: descendants_timeline/gramps_date_normalization.py:228
+#, python-format
+msgid "to %(date)s"
+msgstr "jusqu'à %(date)s"
+
+#: descendants_timeline/gramps_date_normalization.py:298
+msgid "Invalid Gramps date code."
+msgstr "Code de date Gramps invalide."
+
+#: descendants_timeline/gramps_date_normalization.py:304
+msgid "The dateval length does not match the date modifier."
+msgstr "Longueur de dateval incompatible avec le modificateur."
+
+#: descendants_timeline/gramps_date_normalization.py:310
+msgid "Invalid dateval components."
+msgstr "Composantes de dateval invalides."
+
+#: descendants_timeline/gramps_date_normalization.py:323
+msgid "Impossible day for this month of the French Republican calendar."
+msgstr "Jour impossible pour ce mois du calendrier républicain français."
+
+#: descendants_timeline/gramps_date_normalization.py:345
+msgid "The sixth Republican complementary day is invalid for this year."
+msgstr "Sixième jour complémentaire républicain invalide pour cette année."
+
+#: descendants_timeline/gramps_date_normalization.py:347
+msgid "The validity of the sixth complementary day is not established."
+msgstr "Validité du sixième jour complémentaire non établie."
+
+#: descendants_timeline/gramps_date_normalization.py:372
+msgid "Validation of this calendar is not yet established."
+msgstr "Validation de ce calendrier non encore établie."
+
+#: descendants_timeline/gramps_date_normalization.py:374
+msgid "Unresolved new year or dual dating convention."
+msgstr "Convention de nouvel an ou de double date non résolue."
+
+#: descendants_timeline/gramps_date_normalization.py:378
+msgid "A text-only date contains numeric components."
+msgstr "Une date textuelle contient des composantes numériques."
+
+#: descendants_timeline/gramps_date_normalization.py:387
+msgid "Validation without a year is not yet established."
+msgstr "Validation sans année non encore établie."
+
+#: descendants_timeline/gramps_date_normalization.py:389
+msgid "Year outside the datetime.date range."
+msgstr "Année hors du domaine datetime.date."
+
+#: descendants_timeline/gramps_date_normalization.py:395
+msgid "Invalid Gregorian date components."
+msgstr "Composantes grégoriennes invalides."
+
+#: descendants_timeline/gramps_date_normalization.py:399
+msgid "Validation of partial date ranges is not yet established."
+msgstr "Validation des intervalles partiels non encore établie."
+
+#: descendants_timeline/gramps_date_normalization.py:401
+msgid "Reversed date range."
+msgstr "Intervalle de dates inversé."
+
+#: descendants_timeline/gramps_date_normalization.py:434
+#: descendants_timeline/gramps_date_normalization.py:437
+msgid "The bound before this date is outside the datetime.date range."
+msgstr "La borne avant cette date sort du domaine datetime.date."
+
+#: descendants_timeline/gramps_date_normalization.py:457
+#: descendants_timeline/gramps_date_normalization.py:460
+msgid "The bound after this date is outside the datetime.date range."
+msgstr "La borne après cette date sort du domaine datetime.date."
+
+#: descendants_timeline/gramps_date_normalization.py:478
+msgid "The bound before year 1 is outside the datetime.date range."
+msgstr "La borne avant l'an 1 sort du domaine datetime.date."
+
+#: descendants_timeline/gramps_date_normalization.py:505
+#, python-format
+msgid "from %(start)s to %(stop)s"
+msgstr "de %(start)s à %(stop)s"
+
+#: descendants_timeline/gramps_date_normalization.py:522
+msgid "This Gramps date form is not interpreted yet."
+msgstr "Forme de date Gramps non encore interprétée."
+
+#: descendants_timeline/gramps_entrypoint.py:63
+msgid "Traversing the descendants"
+msgstr "Parcours de la descendance"
+
+#: descendants_timeline/gramps_entrypoint.py:65
+msgid "Placing people on the timeline"
+msgstr "Placement sur la chronologie"
+
+#: descendants_timeline/gramps_entrypoint.py:78
+msgid "Loading the timeline"
+msgstr "Chargement de la chronologie"
+
+#: descendants_timeline/gramps_navigation_view.py:277
+#: descendants_timeline/gramps_navigation_view.py:278
+msgid "Cannot build the view"
+msgstr "Vue impossible à construire"
+
+#: descendants_timeline/gramps_navigation_view.py:281
+msgid "The descendants have no date anchor that allows placing people on the timeline."
+msgstr "La descendance ne contient aucun ancrage temporel permettant de positionner les individus sur la chronologie."
+
+#: descendants_timeline/gtk_timeline_widget.py:42
+msgid "Fit to window"
+msgstr "Ajuster à la fenêtre"
+
+#: descendants_timeline/help_button.py:194
+msgid "No documentation available"
+msgstr "Aucune documentation disponible"
+
+#: descendants_timeline/help_button.py:195
+msgid "This plugin has neither a README.md nor a registered help_url."
+msgstr "Ce greffon n’a ni fichier README.md ni help_url enregistrée."
+
+#: descendants_timeline/help_button.py:227
+#, python-format
+msgid "View the ReadMe markdown docs for the %(addon)s view mode"
+msgstr "Afficher la documentation ReadMe (Markdown) du mode d’affichage %(addon)s"
+
+#: descendants_timeline/help_button.py:228
+#, python-format
+msgid "Browse to the Help URL for the %(addon)s view mode"
+msgstr "Ouvrir la page d’aide en ligne du mode d’affichage %(addon)s"
+
+#: descendants_timeline/model/event_date_diagnostic.py:40
+#, python-format
+msgid "SPAN describes a duration, but %(event)s is a single-point event."
+msgstr "SPAN décrit une durée alors que %(event)s est un événement ponctuel."
+
+#: descendants_timeline/model/event_date_diagnostic.py:42
+#, python-format
+msgid "FROM describes the start of a period, which differs from an AFTER bound, but %(event)s is a single-point event."
+msgstr "FROM décrit le début d’une période, distinct d’une borne AFTER, alors que %(event)s est un événement ponctuel."
+
+#: descendants_timeline/model/event_date_diagnostic.py:44
+#, python-format
+msgid "TO describes the end of a period, which differs from a BEFORE bound, but %(event)s is a single-point event."
+msgstr "TO décrit la fin d’une période, distincte d’une borne BEFORE, alors que %(event)s est un événement ponctuel."
+
+#: descendants_timeline/timeline/timeline_model_composer.py:66
+msgid "Calculating dates"
+msgstr "Calcul des dates"
+
+#: descendants_timeline/timeline/timeline_model_composer.py:68
+msgid "Assembling the model"
+msgstr "Assemblage du modèle"
+
+#: descendants_timeline/timeline_renderer.py:816
+msgid "Descendants already shown above"
+msgstr "Descendance déjà décrite plus haut"
+

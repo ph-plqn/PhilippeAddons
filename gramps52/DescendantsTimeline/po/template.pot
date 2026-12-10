@@ -1,0 +1,30 @@
+# Translation template for the 1.2.1 Descendants Timeline view addon for Gramps.
+# Copyright (C) 2026 Philippe Pouliquen
+# This file is distributed under the same license as the Descendants Timeline package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Descendants Timeline 1.2.1\n"
+"Report-Msgid-Bugs-To: ph.plqn@proton.me\n"
+"POT-Creation-Date: 2026-11-19 14:12-0600\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: descendants_timeline.gpr.py:27
+msgid "Descendants Timeline"
+msgstr ""
+
+#: descendants_timeline.gpr.py:28
+msgid "Timeline of descendants and their lifespans."
+msgstr ""
+
+#: descendants_timeline.gpr.py:36
+msgid "Charts"
+msgstr ""
