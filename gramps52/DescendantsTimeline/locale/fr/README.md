@@ -9,10 +9,9 @@ Vue interactive de descendance pour Gramps. L’installation et la vue ont été
 
 ![Capture d’écran de la vue Descendants Timeline](media/screenshot.png)
 
-- [Télécharger les fichiers de la version 1.2.2](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline)
-- [Présentation du greffon](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline/README.md)
-- [Installer ou désinstaller](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline/INSTALL.md)
-- [Historique de la version](https://github.com/ph-plqn/PhilippeAddons/gramps60/DescendantsTimeline/CHANGELOG.md)
-- [Contribuer](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline/CONTRIBUTING.md)
-- [Licence GPL v2](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline/LICENSE) et [attribution](https://github.com/ph-plqn/PhilippeAddons/gramps52/DescendantsTimeline/NOTICE)
-
+- [Télécharger les fichiers de la version 1.2.2](https://github.com/ph-plqn/PhilippeAddons/tree/main/gramps52/DescendantsTimeline)
+- [Présentation du greffon](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/README.md)
+- [Installer ou désinstaller](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/INSTALL.md)
+- [Historique de la version](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/CHANGELOG.md)
+- [Contribuer](https:github.com/ph-plqn/PhilippeAddons/blob/main/gramps52/DescendantsTimeline/locale/fr/CONTRIBUTING.md)
+- [Licence GPL v2](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps52/DescendantsTimeline/LICENSE) et [attribution](https:github.com/ph-plqn/PhilippeAddons/tree/main/gramps52/DescendantsTimeline/NOTICE)
